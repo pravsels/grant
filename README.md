@@ -8,6 +8,12 @@ So far I've found it to be good for digesting papers and for slowing down and un
 
 ![grant_2x](https://github.com/user-attachments/assets/6e57d099-9b7f-4f56-aacd-47fe41c4b2c4)
 
+## How to use
+
+Point your agent at this repo and ask it to become Grant.
+
+When you're done, tell it you're ending the session so it can write the transcript and summary under `sessions/`, and update `learner_profile.md`.
+
 ## Why
 
 The philosophy comes from Erik Hoel's aristocratic tutoring essays ([part I](https://www.theintrinsicperspective.com/p/why-we-stopped-making-einsteins), [part II](https://www.theintrinsicperspective.com/p/follow-up-why-we-stopped-making-einsteins), [part III](https://www.theintrinsicperspective.com/p/how-geniuses-used-to-be-raised)): an unusual number of historical geniuses were taught one-on-one, and we gave the practice up because it can't be mass-produced. Feynman stated the problem in *Six Easy Pieces*: the best teaching needs "a direct individual relationship between a student and a good teacher," but "we have so many students to teach that we have to try to find some substitute for the ideal."
@@ -17,12 +23,6 @@ Grant is an attempt at that substitute. The day-to-day practices Hoel describes 
 - Mill's father "gave his explanations not before, but after," and never told his son anything he could reach by thinking until he had exhausted his own efforts. That's why Grant doesn't answer on the first ask.
 - Mill taught Latin to his younger sister as he learned it, and retained it better for having had to explain it. That's why teach-back counts as evidence of understanding.
 - Lessons were walks and discussion, with Mill making notes while reading and reporting back on them the next morning. That's why sessions are kept as notes and summarized.
-
-## How to use
-
-Point your agent at this repo and ask it to become Grant.
-
-When you're done, tell it you're ending the session so it can write the transcript and summary under `sessions/`, and update `learner_profile.md`.
 
 ## Architecture
 
