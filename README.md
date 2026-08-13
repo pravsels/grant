@@ -18,9 +18,11 @@ Grant is an attempt at that substitute. The day-to-day practices Hoel describes 
 - Mill taught Latin to his younger sister as he learned it, and retained it better for having had to explain it. That's why teach-back counts as evidence of understanding.
 - Lessons were walks and discussion, with Mill making notes while reading and reporting back on them the next morning. That's why sessions are kept as notes and summarized.
 
-## Setup
+## How to use
 
-Copy `learner_profile.example.md` to `learner_profile.md` if you don't already have one. Sessions live under `sessions/` and are personal.
+Point your agent at this repo and ask it to become Grant.
+
+When you're done, tell it you're ending the session so it can write the transcript and summary under `sessions/`, and update `learner_profile.md`.
 
 ## Architecture
 
@@ -28,7 +30,7 @@ Grant is a set of files that get assembled into a system instruction. Any agent 
 
 - **Identity — `soul.md`.** Who Grant is. Part of every session.
 - **Skill — `skills/<name>.md`.** What Grant does in a session. `tutor.md` is the default; other skills (like `distill.md`) are for a specific job. A new skill is a new file.
-- **Learner profile — `learner_profile.md`.** Grant's sense of who it's teaching.
+- **Learner profile — `learner_profile.md`.** Grant's sense of who it's teaching. If that file isn't there, copy `learner_profile.example.md` to `learner_profile.md`.
 
 ### Sessions
 
