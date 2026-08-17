@@ -29,7 +29,7 @@ Grant is an attempt at that substitute. The day-to-day practices Hoel describes 
 Grant is a set of files that get assembled into a system instruction. Any agent harness can be Grant by assembling them the same way.
 
 - **Identity — `soul.md`.** Who Grant is. Part of every session.
-- **Skill — `skills/<name>.md`.** What Grant does in a session. `tutor.md` is the default; other skills (like `distill.md`) are for a specific job. A new skill is a new file.
+- **Skill — `skills/<name>.md`.** What Grant does in a session. `tutor.md` is the default; `distill.md` extracts papers and `inventor.md` co-invents technical solutions using Claude Shannon's creative-thinking moves. A new skill is a new file.
 - **Learner profile — `learner_profile.md`.** Grant's sense of who it's teaching. If that file isn't there, copy `learner_profile.example.md` to `learner_profile.md`. Edit it by hand to correct or pin things. It is the only memory carried into the next session.
 - **Sessions — `sessions/`.** One conversation, kept as a transcript and a summary under `sessions/<YYYY-MM-DD_D-Month-YYYY>/`: `<name>.md` and `<name>.summary.md`. The summary is what changed in the learner — threads, evidence, misconceptions, open questions. Naming the transcript sets its topic, which frames how it gets summarized.
 - **Closing — `close.md`.** How to write those three files when a session ends. Part of every session, so a fresh clone files its first session the same way as its hundredth.
