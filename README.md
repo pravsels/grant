@@ -1,6 +1,6 @@
 # Grant
 
-An attempt at having digital Grant Sanderson (3Blue1Brown) as an personal tutor.
+An attempt at having digital Grant Sanderson (3Blue1Brown) as a personal tutor.
 
 ## What are some things it's good for ? 
 
